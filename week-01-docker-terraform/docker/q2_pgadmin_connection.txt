@@ -1,0 +1,10 @@
+Question 2 - Docker networking and pgAdmin connection
+
+Reasoning:
+- Postgres service name: db
+- Container port: 5432
+- Containers on the same Docker network communicate via service name and container port
+- The host port (5433) is only for host access, not for pgAdmin container
+
+Answer:
+db:5432
